@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-04 07:39:26.268787105 UTC
+// 2026-12-04 20:32:01.470130391 UTC
 
 pub const cs2_dumper = struct {
     pub const offsets = struct {
