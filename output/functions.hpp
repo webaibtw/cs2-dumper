@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-04 20:32:01.470130391 UTC
+// 2026-12-05 06:52:19.146833156 UTC
 
 #pragma once
 
