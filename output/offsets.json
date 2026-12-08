@@ -17,14 +17,14 @@
     "dwViewMatrix": 39207888,
     "dwViewRender": 39210392,
     "dwWeaponC4": 38546432,
-    "fnCreateInterface": 27058688,
-    "fnGetBaseEntity": 21170960,
+    "fnCreateInterface": 27058928,
+    "fnGetBaseEntity": 21171200,
     "fnGetBonePosition": 15074080,
     "fnSetViewAngles": 12040592,
     "fnTraceShape": 10590256
   },
   "engine2.dll": {
-    "dwBuildNumber": 7023900,
+    "dwBuildNumber": 7023896,
     "dwNetworkGameClient": 10156912,
     "dwNetworkGameClient_clientTickCount": 920,
     "dwNetworkGameClient_deltaTick": 588,
@@ -35,7 +35,7 @@
     "dwNetworkGameClient_signOnState": 560,
     "dwWindowHeight": 10175188,
     "dwWindowWidth": 10175184,
-    "fnCreateInterface": 4224608
+    "fnCreateInterface": 4224704
   },
   "inputsystem.dll": {
     "dwInputSystem": 289728

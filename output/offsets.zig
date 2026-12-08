@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-06 20:06:39.825867635 UTC
+// 2026-12-08 01:36:42.817330892 UTC
 
 pub const cs2_dumper = struct {
     pub const offsets = struct {
@@ -22,15 +22,15 @@ pub const cs2_dumper = struct {
             pub const dwViewMatrix: usize = 0x25643D0;
             pub const dwViewRender: usize = 0x2564D98;
             pub const dwWeaponC4: usize = 0x24C2C00;
-            pub const fnCreateInterface: usize = 0x19CE200;
-            pub const fnGetBaseEntity: usize = 0x1430B10;
+            pub const fnCreateInterface: usize = 0x19CE2F0;
+            pub const fnGetBaseEntity: usize = 0x1430C00;
             pub const fnGetBonePosition: usize = 0xE60320;
             pub const fnSetViewAngles: usize = 0xB7B990;
             pub const fnTraceShape: usize = 0xA19830;
         };
         // Module: engine2.dll
         pub const engine2_dll = struct {
-            pub const dwBuildNumber: usize = 0x6B2D1C;
+            pub const dwBuildNumber: usize = 0x6B2D18;
             pub const dwNetworkGameClient: usize = 0x9AFB70;
             pub const dwNetworkGameClient_clientTickCount: usize = 0x398;
             pub const dwNetworkGameClient_deltaTick: usize = 0x24C;
@@ -41,7 +41,7 @@ pub const cs2_dumper = struct {
             pub const dwNetworkGameClient_signOnState: usize = 0x230;
             pub const dwWindowHeight: usize = 0x9B42D4;
             pub const dwWindowWidth: usize = 0x9B42D0;
-            pub const fnCreateInterface: usize = 0x407660;
+            pub const fnCreateInterface: usize = 0x4076C0;
         };
         // Module: inputsystem.dll
         pub const inputsystem_dll = struct {

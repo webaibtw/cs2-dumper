@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-06 20:06:39.825867635 UTC
+// 2026-12-08 01:36:42.817330892 UTC
 
 #pragma once
 
@@ -27,15 +27,15 @@ namespace cs2_dumper {
             constexpr std::ptrdiff_t dwViewMatrix = 0x25643D0;
             constexpr std::ptrdiff_t dwViewRender = 0x2564D98;
             constexpr std::ptrdiff_t dwWeaponC4 = 0x24C2C00;
-            constexpr std::ptrdiff_t fnCreateInterface = 0x19CE200;
-            constexpr std::ptrdiff_t fnGetBaseEntity = 0x1430B10;
+            constexpr std::ptrdiff_t fnCreateInterface = 0x19CE2F0;
+            constexpr std::ptrdiff_t fnGetBaseEntity = 0x1430C00;
             constexpr std::ptrdiff_t fnGetBonePosition = 0xE60320;
             constexpr std::ptrdiff_t fnSetViewAngles = 0xB7B990;
             constexpr std::ptrdiff_t fnTraceShape = 0xA19830;
         }
         // Module: engine2.dll
         namespace engine2_dll {
-            constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D1C;
+            constexpr std::ptrdiff_t dwBuildNumber = 0x6B2D18;
             constexpr std::ptrdiff_t dwNetworkGameClient = 0x9AFB70;
             constexpr std::ptrdiff_t dwNetworkGameClient_clientTickCount = 0x398;
             constexpr std::ptrdiff_t dwNetworkGameClient_deltaTick = 0x24C;
@@ -46,7 +46,7 @@ namespace cs2_dumper {
             constexpr std::ptrdiff_t dwNetworkGameClient_signOnState = 0x230;
             constexpr std::ptrdiff_t dwWindowHeight = 0x9B42D4;
             constexpr std::ptrdiff_t dwWindowWidth = 0x9B42D0;
-            constexpr std::ptrdiff_t fnCreateInterface = 0x407660;
+            constexpr std::ptrdiff_t fnCreateInterface = 0x4076C0;
         }
         // Module: inputsystem.dll
         namespace inputsystem_dll {

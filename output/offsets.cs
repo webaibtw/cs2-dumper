@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-06 20:06:39.825867635 UTC
+// 2026-12-08 01:36:42.817330892 UTC
 
 namespace CS2Dumper.Offsets {
     // Module: client.dll
@@ -21,15 +21,15 @@ namespace CS2Dumper.Offsets {
         public const nint dwViewMatrix = 0x25643D0;
         public const nint dwViewRender = 0x2564D98;
         public const nint dwWeaponC4 = 0x24C2C00;
-        public const nint fnCreateInterface = 0x19CE200;
-        public const nint fnGetBaseEntity = 0x1430B10;
+        public const nint fnCreateInterface = 0x19CE2F0;
+        public const nint fnGetBaseEntity = 0x1430C00;
         public const nint fnGetBonePosition = 0xE60320;
         public const nint fnSetViewAngles = 0xB7B990;
         public const nint fnTraceShape = 0xA19830;
     }
     // Module: engine2.dll
     public static class Engine2Dll {
-        public const nint dwBuildNumber = 0x6B2D1C;
+        public const nint dwBuildNumber = 0x6B2D18;
         public const nint dwNetworkGameClient = 0x9AFB70;
         public const nint dwNetworkGameClient_clientTickCount = 0x398;
         public const nint dwNetworkGameClient_deltaTick = 0x24C;
@@ -40,7 +40,7 @@ namespace CS2Dumper.Offsets {
         public const nint dwNetworkGameClient_signOnState = 0x230;
         public const nint dwWindowHeight = 0x9B42D4;
         public const nint dwWindowWidth = 0x9B42D0;
-        public const nint fnCreateInterface = 0x407660;
+        public const nint fnCreateInterface = 0x4076C0;
     }
     // Module: inputsystem.dll
     public static class InputsystemDll {
