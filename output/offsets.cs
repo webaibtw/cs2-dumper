@@ -1,12 +1,12 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-15 09:48:16.895913961 UTC
+// 2026-12-16 23:53:26.961612698 UTC
 
 namespace CS2Dumper.Offsets {
     // Module: client.dll
     public static class ClientDll {
         public const nint dwCSGOInput = 0x2574560;
-        public const nint dwEntityList = 0x27145B0;
-        public const nint dwGameEntitySystem = 0x27145B0;
+        public const nint dwEntityList = 0x2714590;
+        public const nint dwGameEntitySystem = 0x2714590;
         public const nint dwGameEntitySystem_highestEntityIndex = 0x2120;
         public const nint dwGameRules = 0x255E3F8;
         public const nint dwGameTraceManager = 0x2547228;
@@ -21,10 +21,10 @@ namespace CS2Dumper.Offsets {
         public const nint dwViewMatrix = 0x25643D0;
         public const nint dwViewRender = 0x2564D98;
         public const nint dwWeaponC4 = 0x24C2C00;
-        public const nint fnCreateInterface = 0x19CE2F0;
-        public const nint fnGetBaseEntity = 0x1430C00;
-        public const nint fnGetBonePosition = 0xE60320;
-        public const nint fnSetViewAngles = 0xB7B990;
+        public const nint fnCreateInterface = 0x19CECA0;
+        public const nint fnGetBaseEntity = 0x1431F70;
+        public const nint fnGetBonePosition = 0xE60370;
+        public const nint fnSetViewAngles = 0xB7B9C0;
         public const nint fnTraceShape = 0xA19830;
     }
     // Module: engine2.dll
@@ -38,9 +38,9 @@ namespace CS2Dumper.Offsets {
         public const nint dwNetworkGameClient_maxClients = 0x240;
         public const nint dwNetworkGameClient_serverTickCount = 0x24C;
         public const nint dwNetworkGameClient_signOnState = 0x230;
-        public const nint dwWindowHeight = 0x9B42D4;
-        public const nint dwWindowWidth = 0x9B42D0;
-        public const nint fnCreateInterface = 0x4076C0;
+        public const nint dwWindowHeight = 0x9B42DC;
+        public const nint dwWindowWidth = 0x9B42D8;
+        public const nint fnCreateInterface = 0x407730;
     }
     // Module: inputsystem.dll
     public static class InputsystemDll {
@@ -52,7 +52,7 @@ namespace CS2Dumper.Offsets {
     }
     // Module: soundsystem.dll
     public static class SoundsystemDll {
-        public const nint dwSoundSystem = 0x532470;
+        public const nint dwSoundSystem = 0x532440;
         public const nint dwSoundSystem_engineViewData = 0x6C;
     }
 }

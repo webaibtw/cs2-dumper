@@ -1,13 +1,13 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-15 09:48:16.895913961 UTC
+// 2026-12-16 23:53:26.961612698 UTC
 
 pub const cs2_dumper = struct {
     pub const offsets = struct {
         // Module: client.dll
         pub const client_dll = struct {
             pub const dwCSGOInput: usize = 0x2574560;
-            pub const dwEntityList: usize = 0x27145B0;
-            pub const dwGameEntitySystem: usize = 0x27145B0;
+            pub const dwEntityList: usize = 0x2714590;
+            pub const dwGameEntitySystem: usize = 0x2714590;
             pub const dwGameEntitySystem_highestEntityIndex: usize = 0x2120;
             pub const dwGameRules: usize = 0x255E3F8;
             pub const dwGameTraceManager: usize = 0x2547228;
@@ -22,10 +22,10 @@ pub const cs2_dumper = struct {
             pub const dwViewMatrix: usize = 0x25643D0;
             pub const dwViewRender: usize = 0x2564D98;
             pub const dwWeaponC4: usize = 0x24C2C00;
-            pub const fnCreateInterface: usize = 0x19CE2F0;
-            pub const fnGetBaseEntity: usize = 0x1430C00;
-            pub const fnGetBonePosition: usize = 0xE60320;
-            pub const fnSetViewAngles: usize = 0xB7B990;
+            pub const fnCreateInterface: usize = 0x19CECA0;
+            pub const fnGetBaseEntity: usize = 0x1431F70;
+            pub const fnGetBonePosition: usize = 0xE60370;
+            pub const fnSetViewAngles: usize = 0xB7B9C0;
             pub const fnTraceShape: usize = 0xA19830;
         };
         // Module: engine2.dll
@@ -39,9 +39,9 @@ pub const cs2_dumper = struct {
             pub const dwNetworkGameClient_maxClients: usize = 0x240;
             pub const dwNetworkGameClient_serverTickCount: usize = 0x24C;
             pub const dwNetworkGameClient_signOnState: usize = 0x230;
-            pub const dwWindowHeight: usize = 0x9B42D4;
-            pub const dwWindowWidth: usize = 0x9B42D0;
-            pub const fnCreateInterface: usize = 0x4076C0;
+            pub const dwWindowHeight: usize = 0x9B42DC;
+            pub const dwWindowWidth: usize = 0x9B42D8;
+            pub const fnCreateInterface: usize = 0x407730;
         };
         // Module: inputsystem.dll
         pub const inputsystem_dll = struct {
@@ -53,7 +53,7 @@ pub const cs2_dumper = struct {
         };
         // Module: soundsystem.dll
         pub const soundsystem_dll = struct {
-            pub const dwSoundSystem: usize = 0x532470;
+            pub const dwSoundSystem: usize = 0x532440;
             pub const dwSoundSystem_engineViewData: usize = 0x6C;
         };
     };

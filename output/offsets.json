@@ -1,8 +1,8 @@
 {
   "client.dll": {
     "dwCSGOInput": 39273824,
-    "dwEntityList": 40977840,
-    "dwGameEntitySystem": 40977840,
+    "dwEntityList": 40977808,
+    "dwGameEntitySystem": 40977808,
     "dwGameEntitySystem_highestEntityIndex": 8480,
     "dwGameRules": 39183352,
     "dwGameTraceManager": 39088680,
@@ -17,10 +17,10 @@
     "dwViewMatrix": 39207888,
     "dwViewRender": 39210392,
     "dwWeaponC4": 38546432,
-    "fnCreateInterface": 27058928,
-    "fnGetBaseEntity": 21171200,
-    "fnGetBonePosition": 15074080,
-    "fnSetViewAngles": 12040592,
+    "fnCreateInterface": 27061408,
+    "fnGetBaseEntity": 21176176,
+    "fnGetBonePosition": 15074160,
+    "fnSetViewAngles": 12040640,
     "fnTraceShape": 10590256
   },
   "engine2.dll": {
@@ -33,9 +33,9 @@
     "dwNetworkGameClient_maxClients": 576,
     "dwNetworkGameClient_serverTickCount": 588,
     "dwNetworkGameClient_signOnState": 560,
-    "dwWindowHeight": 10175188,
-    "dwWindowWidth": 10175184,
-    "fnCreateInterface": 4224704
+    "dwWindowHeight": 10175196,
+    "dwWindowWidth": 10175192,
+    "fnCreateInterface": 4224816
   },
   "inputsystem.dll": {
     "dwInputSystem": 289728
@@ -44,7 +44,7 @@
     "dwGameTypes": 1765312
   },
   "soundsystem.dll": {
-    "dwSoundSystem": 5448816,
+    "dwSoundSystem": 5448768,
     "dwSoundSystem_engineViewData": 108
   }
 }

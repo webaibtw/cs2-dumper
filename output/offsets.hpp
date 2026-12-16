@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-15 09:48:16.895913961 UTC
+// 2026-12-16 23:53:26.961612698 UTC
 
 #pragma once
 
@@ -11,8 +11,8 @@ namespace cs2_dumper {
         // Module: client.dll
         namespace client_dll {
             constexpr std::ptrdiff_t dwCSGOInput = 0x2574560;
-            constexpr std::ptrdiff_t dwEntityList = 0x27145B0;
-            constexpr std::ptrdiff_t dwGameEntitySystem = 0x27145B0;
+            constexpr std::ptrdiff_t dwEntityList = 0x2714590;
+            constexpr std::ptrdiff_t dwGameEntitySystem = 0x2714590;
             constexpr std::ptrdiff_t dwGameEntitySystem_highestEntityIndex = 0x2120;
             constexpr std::ptrdiff_t dwGameRules = 0x255E3F8;
             constexpr std::ptrdiff_t dwGameTraceManager = 0x2547228;
@@ -27,10 +27,10 @@ namespace cs2_dumper {
             constexpr std::ptrdiff_t dwViewMatrix = 0x25643D0;
             constexpr std::ptrdiff_t dwViewRender = 0x2564D98;
             constexpr std::ptrdiff_t dwWeaponC4 = 0x24C2C00;
-            constexpr std::ptrdiff_t fnCreateInterface = 0x19CE2F0;
-            constexpr std::ptrdiff_t fnGetBaseEntity = 0x1430C00;
-            constexpr std::ptrdiff_t fnGetBonePosition = 0xE60320;
-            constexpr std::ptrdiff_t fnSetViewAngles = 0xB7B990;
+            constexpr std::ptrdiff_t fnCreateInterface = 0x19CECA0;
+            constexpr std::ptrdiff_t fnGetBaseEntity = 0x1431F70;
+            constexpr std::ptrdiff_t fnGetBonePosition = 0xE60370;
+            constexpr std::ptrdiff_t fnSetViewAngles = 0xB7B9C0;
             constexpr std::ptrdiff_t fnTraceShape = 0xA19830;
         }
         // Module: engine2.dll
@@ -44,9 +44,9 @@ namespace cs2_dumper {
             constexpr std::ptrdiff_t dwNetworkGameClient_maxClients = 0x240;
             constexpr std::ptrdiff_t dwNetworkGameClient_serverTickCount = 0x24C;
             constexpr std::ptrdiff_t dwNetworkGameClient_signOnState = 0x230;
-            constexpr std::ptrdiff_t dwWindowHeight = 0x9B42D4;
-            constexpr std::ptrdiff_t dwWindowWidth = 0x9B42D0;
-            constexpr std::ptrdiff_t fnCreateInterface = 0x4076C0;
+            constexpr std::ptrdiff_t dwWindowHeight = 0x9B42DC;
+            constexpr std::ptrdiff_t dwWindowWidth = 0x9B42D8;
+            constexpr std::ptrdiff_t fnCreateInterface = 0x407730;
         }
         // Module: inputsystem.dll
         namespace inputsystem_dll {
@@ -58,7 +58,7 @@ namespace cs2_dumper {
         }
         // Module: soundsystem.dll
         namespace soundsystem_dll {
-            constexpr std::ptrdiff_t dwSoundSystem = 0x532470;
+            constexpr std::ptrdiff_t dwSoundSystem = 0x532440;
             constexpr std::ptrdiff_t dwSoundSystem_engineViewData = 0x6C;
         }
     }
