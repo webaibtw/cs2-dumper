@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-23 13:23:55.792149548 UTC
+// 2026-12-23 22:42:46.705303779 UTC
 
 #![allow(non_upper_case_globals, unused)]
 
