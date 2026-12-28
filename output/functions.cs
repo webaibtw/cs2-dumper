@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-28 05:29:13.359079066 UTC
+// 2026-12-28 15:56:24.851633697 UTC
 
 namespace CS2Dumper.Functions {
     // Module: client.dll
