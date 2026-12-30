@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-30 05:38:49.327740968 UTC
+// 2026-12-30 23:49:08.770694201 UTC
 
 pub const cs2_dumper = struct {
     pub const patterns = struct {
