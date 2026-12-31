@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-31 14:07:11.652305434 UTC
+// 2026-12-31 23:18:32.621888892 UTC
 
 pub const cs2_dumper = struct {
     pub const functions = struct {
