@@ -1,5 +1,5 @@
 // Generated using https://github.com/a2x/cs2-dumper
-// 2026-12-30 23:49:08.770694201 UTC
+// 2026-12-31 05:39:52.993428992 UTC
 
 namespace CS2Dumper.Offsets {
     // Module: client.dll
